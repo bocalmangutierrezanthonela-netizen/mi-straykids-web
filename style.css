@@ -1,0 +1,207 @@
+/* Fondo y letras generales */
+body {
+   background-color:#0b1f4b !important;/* azul oscuro */
+    color: white; /* letras blancas */
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* ID (solo uno) */
+#titulo {
+    color: #ffd500; /* amarillo */
+    font-family: Impact;
+    font-size: 55px;
+    text-align: center;
+}
+
+/* Class */
+.texto {
+    font-size: 18px;
+    color: white;
+    line-height: 1.6; /* interlineado */
+    word-spacing: 2px; /* separación entre palabras */
+}
+
+/* Class */
+.subtitulo {
+    color: #4da6ff; /* azul claro */
+    font-size: 28px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* Imagen */
+.foto {
+    width: 250px;
+    border: 5px solid #ffd500; /* borde amarillo */
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* Para que se vea más ordenado */
+header, section, aside, footer {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* LINKS */
+a {
+    color: #ffd500; /* amarillo */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* LISTA DE SUBTEMAS (con links internos) */
+.lista {
+    list-style-position: inside;
+    text-align: left;
+    display: inline-block;
+    margin: 0 auto;
+    padding-left: 0;
+}
+
+/* LISTA DE FUENTES (igual a la de arriba) */
+.lista-izquierda {
+    list-style-position: inside;
+    text-align: left;
+    display: inline-block;
+    margin: 0 auto;
+    padding-left: 0;
+}
+
+/* TABLA */
+.tabla {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #102a52;
+    color: white;
+}
+
+.tabla th {
+    background-color: #ffd500;
+    color: #0b1d39;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.tabla td {
+    border: 2px solid #4da6ff;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* ===== SEMANA 4 ===== */
+
+/* MENÚ */
+.menu {
+    background-color: #ffd500;
+    width: 100%;
+    height: 60px;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li {
+    float: left;
+    width: 25%;
+    text-align: center;
+    line-height: 60px;
+}
+
+/* PSEUDO-CLASE HOVER */
+.menu ul li a:hover {
+    background-color: #4da6ff;
+    color: white;
+}
+
+/* COMBINACIÓN DE CLASES */
+.texto.especial {
+    color: #4da6ff;
+    font-style: italic;
+}
+
+/* AGRUPACIÓN DE SELECTORES */
+aside, footer {
+    background-color: #102a52;
+    padding: 15px;
+}
+
+/* SELECTOR DESCENDIENTE */
+.logros li {
+    color: #ffd500;
+    font-weight: bold;
+}
+
+.logros {
+    text-align: center;
+    list-style-position: inside;
+    margin: 0;
+    padding: 0;
+}
+
+.logros li {
+    margin: 5px 0;
+}
+
+header {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+}
+
+aside {
+    padding: 20px;
+}
+
+footer {
+    padding: 15px;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+}
+
+/* TITULOS AMARILLOS */
+h1, h2{
+color:#ffd700 !important;
+}
+
+/* SUBTITULOS AZUL CLARO */
+.subtitulo{
+color:#66ccff !important;
+}
+
+/* ENLACES */
+a{
+color:#ffd700 !important;
+text-decoration:none;
+}
+
+a:hover{
+color:#ffea00 !important;
+}
+
+/* ===== ARREGLO DEL MENÚ (LETRAS AZULES) ===== */
+.menu a{
+color:#0b1f4b !important;
+font-weight:bold;
+text-decoration:none;
+}
+
+.menu a:hover{
+color:#0033cc !important;
+}
